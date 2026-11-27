@@ -3,7 +3,7 @@
 Tuteur IA pour élèves du secondaire rwandais, basé sur un modèle de langage et ancré dans le contenu des manuels scolaires (RAG). Projet réalisé pour le défi « L'IA dans le système éducatif rwandais » (Digital Umuganda / Deep Learning IndabaX Cameroun).
 
 - **Démo en ligne :** https://huggingface.co/spaces/Stephanie246/tuteur-ia-rwanda
-- **Statut :** 🚧 en cours de développement (dernière mise à jour : [date])
+- **Statut :** 🚧 en cours de développement (dernière mise à jour : 27/11/2026)
 
 ## Objectif
 
